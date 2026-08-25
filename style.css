@@ -1,0 +1,40 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100vh;
+    height: 100vh;
+    justify-content: center;
+}
+
+section {
+    border: 5px solid #ffd700;
+    text-align: center;
+    width: 600px;
+    border-radius: 15px;
+    justify-content: center;
+}
+
+div {
+    margin-block: 20px;
+}
+
+h1 {
+    color: #ffd700;
+}
+
+p {
+    color: #575757;
+}
+
+.um {
+    margin-bottom: 90px;
+}
+
+button {
+    margin-bottom: 90px;
+}
